@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/actores/gato_cautivo.gd" id="1_r"]
+[ext_resource type="Texture2D" uid="uid://d0hamxmqgl3hc" path="res://assets/gatoasalvar.png" id="2_r"]
+
+[sub_resource type="RectangleShape2D" id="rect_1"]
+size = Vector2(70, 80)
+
+[node name="GatoCautivo" type="Area2D" groups=["gatos"]]
+collision_layer = 0
+collision_mask = 1
+script = ExtResource("1_r")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -35.7)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("2_r")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -40)
+shape = SubResource("rect_1")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
