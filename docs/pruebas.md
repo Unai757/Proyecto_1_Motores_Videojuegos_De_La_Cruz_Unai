@@ -30,8 +30,8 @@ Estas son las pruebas que voy a hacer al nivel. La columna "Resultado real" la r
 
 | Nº | Qué hago | Resultado esperado | Resultado real |
 |---|---|---|---|
-| 12 | Pasar con el samurái por el punto de control | La bandera se pone verde y sale el aviso | Por probar |
-| 13 | Dejar que el enemigo pase por encima sin que yo esté cerca | No pasa nada, la bandera sigue gris | Por probar |
-| 14 | Activarlo y caerme por un hueco | Pierdo una vida y reaparezco en el punto de control | Por probar |
-| 15 | Volver a pasar por el punto ya activado | No pasa nada | Por probar |
-| 16 | Añadir la capa 2 a la máscara y dejar pasar al enemigo | El enemigo lo activa (así compruebo que la máscara funciona). Luego lo dejo como estaba | Por probar |
+| 12 | Pasar con el samurái por el punto de control | La bandera se pone verde y sale el aviso | Si lo hace |
+| 13 | Dejar que el enemigo pase por encima sin que yo esté cerca | No pasa nada, la bandera sigue gris | Si lo hace |
+| 14 | Activarlo y caerme por un hueco | Pierdo una vida y reaparezco en el punto de control | Si lo hace |
+| 15 | Volver a pasar por el punto ya activado | No pasa nada | Si lo hace |
+| 16 | Añadir la capa 2 a la máscara y dejar pasar al enemigo | El enemigo lo activa (así compruebo que la máscara funciona). Luego lo dejo como estaba | Si lo hace |
