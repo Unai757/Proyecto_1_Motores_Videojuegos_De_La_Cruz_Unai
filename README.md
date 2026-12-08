@@ -1,6 +1,6 @@
-# Proyecto 1: Motores de Videojuegos (De La Cruz, Unai)
+# Proyecto 1: Motores de Videojuegos (De La Cruz Unai)
 
-**Versión actual: 0.2** (hecho con Godot 4.7)
+**Versión actual: 0.3** (hecho con Godot 4.7)
 
 ## De qué va el juego
 
@@ -73,4 +73,4 @@ docs/              controles y pruebas
 ## Cosas que faltan
 
 - Solo hay un nivel y no hay menú ni sonido.
-- El suelo está hecho con sprites colocados a mano. En la 0.3 lo cambiaré por un TileMap.
+
