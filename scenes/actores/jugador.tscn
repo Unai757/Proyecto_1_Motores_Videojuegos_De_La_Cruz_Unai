@@ -1,0 +1,47 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/actores/jugador.gd" id="1_r"]
+[ext_resource type="Texture2D" uid="uid://bb6dacxs0uklx" path="res://assets/Sprite-0002.png" id="2_r"]
+
+[sub_resource type="RectangleShape2D" id="rect_1"]
+size = Vector2(34, 68)
+
+[sub_resource type="RectangleShape2D" id="rect_2"]
+size = Vector2(64, 56)
+
+[node name="Jugador" type="CharacterBody2D" groups=["jugador"]]
+collision_mask = 8
+script = ExtResource("1_r")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(1.35, -40.5)
+scale = Vector2(0.45, 0.45)
+texture = ExtResource("2_r")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -34)
+shape = SubResource("rect_1")
+
+[node name="AttackArea" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackArea"]
+position = Vector2(0, -36)
+shape = SubResource("rect_2")
+
+[node name="Tajo" type="Polygon2D" parent="."]
+visible = false
+position = Vector2(46, -40)
+color = Color(1, 1, 1, 0.85)
+polygon = PackedVector2Array(-8, -30, 14, -18, 24, 0, 14, 18, -8, 30, 2, 10, 6, 0, 2, -10)
+
+[node name="AttackTimer" type="Timer" parent="."]
+wait_time = 0.18
+one_shot = true
+
+[node name="HitTimer" type="Timer" parent="."]
+wait_time = 1.2
+one_shot = true
+
+[connection signal="timeout" from="AttackTimer" to="." method="_on_attack_timer_timeout"]
